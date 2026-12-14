@@ -7,7 +7,7 @@ To access and use the script, open the "humphrk3-final_project.R" file, which co
 
 Data
 
-The data for this project were collected from Rotten Tomatoes. The variables of focus are the content rating and reviews for each show in the sample. The reviews represent the percentage of approved professional critic reviews from the specific source that are positive. The content rating represents the maturity rating the source assigned to each show. The ratings that were used are TV-G, TV-PG, TV-14, and TV-MA. TV-G represents a general audience, TV-PG suggests parental guidance, TV-14 means the content is unsuitable for those under 14, and TV-MA means the content is unsuitable for those under 17.
+The data for this project were collected from Rotten Tomatoes. The variables of focus are each show’s content rating and reviews. The reviews represent the percentage of approved professional critic reviews from the specific source that are positive. The content rating represents the maturity rating the source assigned to each show. The ratings that were used are TV-G, TV-PG, TV-14, and TV-MA. TV-G represents a general audience, TV-PG suggests parental guidance, TV-14 means the content is unsuitable for those under 14, and TV-MA means the content is unsuitable for those under 17.
 
 Operationalization
 
